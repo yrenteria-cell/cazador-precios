@@ -1,13 +1,13 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-11-28 04:24 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-11-28 12:48 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
 | Lavadora Secadora SAMSUNG Eléctrica 26 Kg Bespoke AI Laundry Combo WD26DB8995BZC | Carulla | $3.999.053 | $6.999.872 | $3.999.053 | — | −43% | 4 | https://secure.carulla.com/lavadora-secadora-samsung-gas-26-kilogramo-wd26db8995bzco-silver-3179327/p |
 | Celular Moto Edge 70 Fusion 5G, RAM 12 GB, 256 GB, 6.8", celeste | Panamericana | $1.109.900 | $1.899.000 | $1.109.900 | — | −42% | 4 | https://www.panamericana.com.co/celular-moto-edge-70-fusion-ram-12gb-256gb-5g-6-8-celeste--729376/p |
 | Máquina de café Haceb con molino integrado Lino | Haceb | $999.900 | $1.699.901 | $999.900 | — | −41% | 4 | https://www.haceb.com/cafe-espressomolino-haceb-lino-9003569/p |
-| Parlante Soundcore Boom 3i de 50 W RMS, negro | Panamericana | $319.900 | $475.900 | $475.900 | — | −33% | 4 | https://www.panamericana.com.co/parlante-boom-3i-de-50w-rms-negro-716444/p |
+| Parlante Soundcore Boom 3i de 50 W RMS, negro | Panamericana | $319.900 | $475.900 | $319.900 | — | −33% | 4 | https://www.panamericana.com.co/parlante-boom-3i-de-50w-rms-negro-716444/p |
 | Aspiradora Inalámbrica T-Fal X-Pert 7.60 140 Watts 6 Accesorios | Olímpica | $559.930 | $799.900 | $559.930 | — | −30% | 4 | https://www.olimpica.com/aspiradora-inalambrica-t-fal-x-pert-7-60/p |
 | Estufa de Mesa Haceb Avellana Gas Natural 4 Puestos Inoxidable | Olímpica | $254.030 | $362.900 | $254.030 | — | −30% | 4 | https://www.olimpica.com/estufa-de-mesa-haceb-avellana-t-gn-ne/p |
 | Estufa de Piso Haceb Romero Réflex Gas Natural 4 Puestos Negro 50-V GN NE | Olímpica | $760.130 | $1.085.900 | $760.130 | — | −30% | 4 | https://www.olimpica.com/estufa-haceb-romero-reflex-50-vidrio---gas-natural---negra/p |
@@ -27,7 +27,7 @@ Actualizado: 2026-11-28 04:24 (hora Colombia). Productos cuyo precio de hoy est�
 | Juego Wolverine para PS5 | Panamericana | $219.900 | $279.900 | $219.900 | — | −21% | 4 | https://www.panamericana.com.co/juego-ps5-wolverine-729052/p |
 | Celular Xiaomi Redmi A7 Pro, RAM 4 GB, 128 GB, 6.9", azul | Panamericana | $459.900 | $579.900 | $459.900 | — | −21% | 4 | https://www.panamericana.com.co/celular-xiaomi-redmi-a7-pro-ram-4gb-128-gb-6-9-azul-729450/p |
 | Celular Xiaomi Redmi A7 Pro, RAM 4 GB, 128 GB, 6.9", negro | Panamericana | $459.900 | $579.900 | $459.900 | — | −21% | 4 | https://www.panamericana.com.co/celular-xiaomi-redmi-a7-pro-ram-4gb-128-gb-6-9-negro-729447/p |
-| Portátil Asus TUF gaming A15 FA506NCG-HN193W de 15.6", AMD Ryzen 7, RAM 8 GB, 51 | Panamericana | $2.618.000 | $3.299.900 | $3.299.900 | — | −21% | 4 | https://www.panamericana.com.co/portatil-asus-tuf-gaming-a15-fa506ncg-hn193w-de-15-6-amd-ryzen-7-ram-8-gb-512gb-ssd-w11-negro-721683/p |
+| Portátil Asus TUF gaming A15 FA506NCG-HN193W de 15.6", AMD Ryzen 7, RAM 8 GB, 51 | Panamericana | $2.618.000 | $3.299.900 | $2.618.000 | — | −21% | 4 | https://www.panamericana.com.co/portatil-asus-tuf-gaming-a15-fa506ncg-hn193w-de-15-6-amd-ryzen-7-ram-8-gb-512gb-ssd-w11-negro-721683/p |
 | Lavadora Haceb Ivy 14 Kg Carga Superior Digital Gc La14Evi16B | Olímpica | $1.272.530 | $1.599.752 | $1.272.530 | — | −20% | 4 | https://www.olimpica.com/lavadora-haceb-ivy-14-kg-digl-gc---la14evi16b/p |
 | Horno Microondas Haceb 1530 Watts 31 Lt Negro Mohb1.131Lne | Olímpica | $349.230 | $439.032 | $349.230 | — | −20% | 4 | https://www.olimpica.com/horno-microondas-haceb-1-1---31l-ne/p |
 | Estufa de Piso Haceb Cristal 60-T 4 Puestos Gas Natural Negro | Olímpica | $1.367.730 | $1.719.432 | $1.367.730 | — | −20% | 4 | https://www.olimpica.com/estufa-haceb-cristal-60-t-gn-negro/p |
@@ -37,6 +37,7 @@ Actualizado: 2026-11-28 04:24 (hora Colombia). Productos cuyo precio de hoy est�
 | Bateria de Cocina IMUSA Maestro 7 Piezas Acero Inoxidable | Imusa | $371.939 | $459.900 | $371.939 | — | −19% | 4 | https://www.imusa.com.co/bateria-cocina-imusa-maestro-7-piezas-acero-inoxidable/p |
 | Nevera Electrolux Congelador Inferior Frost 173L Compacta Negra ERB163HB | Electrolux | $899.900 | $1.099.900 | $899.900 | — | −18% | 4 | https://www.electrolux.com.co/erb163hb-refrigerador-frost-bottom-freezer-electrolux-166-litros-black/p |
 | Nevera Bottom Freezer No Frost 357Litros Indurama Ri 6357Cr | Carulla | $1.799.900 | $2.199.900 | $1.799.900 | — | −18% | 3 | https://secure.carulla.com/nevera-bottom-freezer-no-frost-357litros-indurama-ri-6357cr-104789577-mp/p |
+| Iphone 14 Pro Max Reacondicionado 5G 512 Gb 6 Gb Ram Plata | Carulla | $2.999.900 | $3.649.900 | $2.999.900 | — | −18% | 4 | https://secure.carulla.com/iphone-14-pro-max-reacondicionado-5g-512-gb-6-gb-ram-plata-105409871-mp/p |
 | Lavadora Carga Superior Midea 20kg (44libras) Gris MA500W200/G-CO | Olímpica | $1.456.900 | $1.756.900 | $1.456.900 | — | −17% | 4 | https://www.olimpica.com/lavadora-carga-superior-midea-20kg--44libras--gris-ma500w200-g-co-1002382555/p |
 | Freidora de Aire OSTER 7.5 litros  Digital Negro 2204933 | Carulla | $364.900 | $439.900 | $364.900 | — | −17% | 4 | https://secure.carulla.com/freidora-75-digital-oster-75-litros-digital-negro-con-plateado-2204933-3187091/p |
 | Parlante con Bluetooth BOC300 1Hora de 60 W RMS | Panamericana | $249.900 | $299.900 | $249.900 | — | −17% | 4 | https://www.panamericana.com.co/parlante-de-bluetooth-60w-rms-boc300-negro-732160/p |
@@ -44,7 +45,6 @@ Actualizado: 2026-11-28 04:24 (hora Colombia). Productos cuyo precio de hoy est�
 | Celular Samsung Galaxy S23 5G 128Gb Ram 8G Negro Reacondicionado | Carulla | $1.149.900 | $1.369.900 | $1.149.900 | — | −16% | 4 | https://secure.carulla.com/celular-samsung-galaxy-s23-5g-128gb-ram-8g-negro-reacondicionado-104745531-mp/p |
 | Portátil HP OmniBook 3 AMD Ryzen 3 30 RAM 8 GB 512 GB SSD 14hy0030la | Carulla | $1.599.000 | $1.899.000 | $1.599.000 | — | −16% | 4 | https://secure.carulla.com/computador-portatil-hp-omnibook-3-amd-ryzen-3-30-ryzen-3-30-ram-8-gb-512-gb-ssd-14-hy0030la-3248879/p |
 | Televisor KALLEY 65 pulgadas Mini LED Uhd4K Smart TV 65GM405 | Carulla | $2.699.900 | $3.199.900 | $2.699.900 | — | −16% | 4 | https://secure.carulla.com/televisor-kalley-65-pulgadas-mini-led-uhd-4k-smart-tv-65gm405-3249632/p |
-| Nevera 450 litros congelador inferior Xpert Inverter- No Frost | Whirlpool | $2.912.524 | $3.449.900 | $2.999.900 | — | −16% | 4 | https://www.whirlpool.com.co/refrigerador-bottom-mount-xpert-inverter-450lts-16p/p |
 | Freidora de Aire OSTER 6 litros Digital negro 2204924 | Carulla | $329.900 | $389.900 | $329.900 | — | −15% | 4 | https://secure.carulla.com/freidora-6l-digital-oster-6litros-digital-negro-con-plateado-2204924-3187090/p |
 | Consola portátil My Arcade Gamer V Tetris 201 en 1 | Panamericana | $240.450 | $282.900 | $240.450 | — | −15% | 4 | https://www.panamericana.com.co/consola-portatil-my-arcade-gamer-v-tetris-201-en-1-715426/p |
 | Consola portátil de bolsillo player Galaga 2 en 1 | Panamericana | $240.450 | $282.900 | $240.450 | — | −15% | 4 | https://www.panamericana.com.co/consola-portatil-galaga-2-en-1-715424/p |
