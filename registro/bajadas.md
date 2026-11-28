@@ -1,11 +1,10 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-11-28 12:48 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-11-28 18:00 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
 | Lavadora Secadora SAMSUNG Eléctrica 26 Kg Bespoke AI Laundry Combo WD26DB8995BZC | Carulla | $3.999.053 | $6.999.872 | $3.999.053 | — | −43% | 4 | https://secure.carulla.com/lavadora-secadora-samsung-gas-26-kilogramo-wd26db8995bzco-silver-3179327/p |
-| Celular Moto Edge 70 Fusion 5G, RAM 12 GB, 256 GB, 6.8", celeste | Panamericana | $1.109.900 | $1.899.000 | $1.109.900 | — | −42% | 4 | https://www.panamericana.com.co/celular-moto-edge-70-fusion-ram-12gb-256gb-5g-6-8-celeste--729376/p |
 | Máquina de café Haceb con molino integrado Lino | Haceb | $999.900 | $1.699.901 | $999.900 | — | −41% | 4 | https://www.haceb.com/cafe-espressomolino-haceb-lino-9003569/p |
 | Parlante Soundcore Boom 3i de 50 W RMS, negro | Panamericana | $319.900 | $475.900 | $319.900 | — | −33% | 4 | https://www.panamericana.com.co/parlante-boom-3i-de-50w-rms-negro-716444/p |
 | Aspiradora Inalámbrica T-Fal X-Pert 7.60 140 Watts 6 Accesorios | Olímpica | $559.930 | $799.900 | $559.930 | — | −30% | 4 | https://www.olimpica.com/aspiradora-inalambrica-t-fal-x-pert-7-60/p |
@@ -24,9 +23,8 @@ Actualizado: 2026-11-28 12:48 (hora Colombia). Productos cuyo precio de hoy est�
 | Aspiradora robot Electrolux 4 en 1 Laser Urban Gris ERB80 | Electrolux | $999.900 | $1.299.900 | $999.900 | — | −23% | 4 | https://www.electrolux.com.co/aspiradora-robot-electrolux-4-en-1-wi-fi-experience-mepeo-inteligente-y-base-autolimpieza--erb80-/p |
 | Combo Continental Estufa Vidrio Negra 5883 + Campana 7221 | Carulla | $1.069.900 | $1.390.000 | $1.069.900 | — | −23% | 4 | https://secure.carulla.com/combo-continental-estufa-vidrio-negra-5883-campana-7221-104887537-mp/p |
 | iPad Sexta Generacion Wifi Gris espacial 32GB Reacondicionado | Olímpica | $399.900 | $509.900 | $399.900 | — | −22% | 4 | https://www.olimpica.com/ipad-sexta-generacion-wifi-gris-espacial-32gb-reacondicionado-1002330856/p |
+| iPad 6 WiFi Reacondicionado 32GB Gris Espacial | Olímpica | $399.900 | $509.900 | $399.900 | — | −22% | 4 | https://www.olimpica.com/ipad-6-wifi-reacondicionado-32gb-gris-espacial-1002379346/p |
 | Juego Wolverine para PS5 | Panamericana | $219.900 | $279.900 | $219.900 | — | −21% | 4 | https://www.panamericana.com.co/juego-ps5-wolverine-729052/p |
-| Celular Xiaomi Redmi A7 Pro, RAM 4 GB, 128 GB, 6.9", azul | Panamericana | $459.900 | $579.900 | $459.900 | — | −21% | 4 | https://www.panamericana.com.co/celular-xiaomi-redmi-a7-pro-ram-4gb-128-gb-6-9-azul-729450/p |
-| Celular Xiaomi Redmi A7 Pro, RAM 4 GB, 128 GB, 6.9", negro | Panamericana | $459.900 | $579.900 | $459.900 | — | −21% | 4 | https://www.panamericana.com.co/celular-xiaomi-redmi-a7-pro-ram-4gb-128-gb-6-9-negro-729447/p |
 | Portátil Asus TUF gaming A15 FA506NCG-HN193W de 15.6", AMD Ryzen 7, RAM 8 GB, 51 | Panamericana | $2.618.000 | $3.299.900 | $2.618.000 | — | −21% | 4 | https://www.panamericana.com.co/portatil-asus-tuf-gaming-a15-fa506ncg-hn193w-de-15-6-amd-ryzen-7-ram-8-gb-512gb-ssd-w11-negro-721683/p |
 | Lavadora Haceb Ivy 14 Kg Carga Superior Digital Gc La14Evi16B | Olímpica | $1.272.530 | $1.599.752 | $1.272.530 | — | −20% | 4 | https://www.olimpica.com/lavadora-haceb-ivy-14-kg-digl-gc---la14evi16b/p |
 | Horno Microondas Haceb 1530 Watts 31 Lt Negro Mohb1.131Lne | Olímpica | $349.230 | $439.032 | $349.230 | — | −20% | 4 | https://www.olimpica.com/horno-microondas-haceb-1-1---31l-ne/p |
@@ -36,7 +34,7 @@ Actualizado: 2026-11-28 12:48 (hora Colombia). Productos cuyo precio de hoy est�
 | Consola Onyx 85x182x38 | Olímpica | $3.199.200 | $3.999.000 | $3.199.200 | — | −20% | 4 | https://www.olimpica.com/consola-onyx-85x182x38-1002401874/p |
 | Bateria de Cocina IMUSA Maestro 7 Piezas Acero Inoxidable | Imusa | $371.939 | $459.900 | $371.939 | — | −19% | 4 | https://www.imusa.com.co/bateria-cocina-imusa-maestro-7-piezas-acero-inoxidable/p |
 | Nevera Electrolux Congelador Inferior Frost 173L Compacta Negra ERB163HB | Electrolux | $899.900 | $1.099.900 | $899.900 | — | −18% | 4 | https://www.electrolux.com.co/erb163hb-refrigerador-frost-bottom-freezer-electrolux-166-litros-black/p |
-| Nevera Bottom Freezer No Frost 357Litros Indurama Ri 6357Cr | Carulla | $1.799.900 | $2.199.900 | $1.799.900 | — | −18% | 3 | https://secure.carulla.com/nevera-bottom-freezer-no-frost-357litros-indurama-ri-6357cr-104789577-mp/p |
+| Nevera Bottom Freezer No Frost 357Litros Indurama Ri 6357Cr | Carulla | $1.799.900 | $2.199.900 | $1.799.900 | — | −18% | 4 | https://secure.carulla.com/nevera-bottom-freezer-no-frost-357litros-indurama-ri-6357cr-104789577-mp/p |
 | Iphone 14 Pro Max Reacondicionado 5G 512 Gb 6 Gb Ram Plata | Carulla | $2.999.900 | $3.649.900 | $2.999.900 | — | −18% | 4 | https://secure.carulla.com/iphone-14-pro-max-reacondicionado-5g-512-gb-6-gb-ram-plata-105409871-mp/p |
 | Lavadora Carga Superior Midea 20kg (44libras) Gris MA500W200/G-CO | Olímpica | $1.456.900 | $1.756.900 | $1.456.900 | — | −17% | 4 | https://www.olimpica.com/lavadora-carga-superior-midea-20kg--44libras--gris-ma500w200-g-co-1002382555/p |
 | Freidora de Aire OSTER 7.5 litros  Digital Negro 2204933 | Carulla | $364.900 | $439.900 | $364.900 | — | −17% | 4 | https://secure.carulla.com/freidora-75-digital-oster-75-litros-digital-negro-con-plateado-2204933-3187091/p |
