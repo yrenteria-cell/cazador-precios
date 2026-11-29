@@ -1,6 +1,6 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-11-29 07:44 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-11-29 16:00 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
@@ -9,6 +9,7 @@ Actualizado: 2026-11-29 07:44 (hora Colombia). Productos cuyo precio de hoy est�
 | Parlante Soundcore Boom 3i de 50 W RMS, negro | Panamericana | $319.900 | $475.900 | $319.900 | — | −33% | 5 | https://www.panamericana.com.co/parlante-boom-3i-de-50w-rms-negro-716444/p |
 | Aspiradora Inalámbrica T-Fal X-Pert 7.60 140 Watts 6 Accesorios | Olímpica | $559.930 | $799.900 | $559.930 | — | −30% | 5 | https://www.olimpica.com/aspiradora-inalambrica-t-fal-x-pert-7-60/p |
 | Acer Kb272 Ebi Monitor Ips Full Hd De 27 Pulgamd Freesync 100Hz | Carulla | $449.900 | $599.999 | $449.900 | — | −25% | 5 | https://secure.carulla.com/acer-kb272-ebi-monitor-ips-full-hd-de-27-pulgamd-freesync-100hz-103249688-mp/p |
+| Monitor SAMSUNG D300 22 pulgadas IPS  NEGRO 90 Hz LS22D300GANXZA | Carulla | $246.000 | $320.950 | $246.000 | — | −23% | 5 | https://secure.carulla.com/monitor-samsung-ls22d300ganxza-22-pulgadas-ips-ls22d300ganxza-monitor-de-oficina-negro-3214068/p |
 | Audífonos con Bluetooth Sony WF-C710N, azules | Panamericana | $229.900 | $299.900 | $229.900 | — | −23% | 5 | https://www.panamericana.com.co/audifonos-azules-bluetooth-sony-wf-c710-704926/p |
 | Aspiradora robot Electrolux 4 en 1 Laser Urban Gris ERB80 | Electrolux | $999.900 | $1.299.900 | $999.900 | — | −23% | 5 | https://www.electrolux.com.co/aspiradora-robot-electrolux-4-en-1-wi-fi-experience-mepeo-inteligente-y-base-autolimpieza--erb80-/p |
 | Combo Continental Estufa Vidrio Negra 5883 + Campana 7221 | Carulla | $1.069.900 | $1.390.000 | $1.069.900 | — | −23% | 5 | https://secure.carulla.com/combo-continental-estufa-vidrio-negra-5883-campana-7221-104887537-mp/p |
