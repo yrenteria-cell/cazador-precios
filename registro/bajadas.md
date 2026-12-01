@@ -1,14 +1,12 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-11-30 07:16 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-11-30 21:29 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
 | Máquina de café Haceb con molino integrado Lino | Haceb | $999.900 | $1.699.901 | $999.900 | $1.699.901 | −41% | 6 | https://www.haceb.com/cafe-espressomolino-haceb-lino-9003569/p |
 | Parlante Soundcore Boom 3i de 50 W RMS, negro | Panamericana | $319.900 | $475.900 | $319.900 | $475.900 | −33% | 6 | https://www.panamericana.com.co/parlante-boom-3i-de-50w-rms-negro-716444/p |
-| Combo Continental Estufa Vidrio Negra 5883 + Campana 7221 | Carulla | $1.069.900 | $1.390.000 | $1.069.900 | $1.390.000 | −23% | 6 | https://secure.carulla.com/combo-continental-estufa-vidrio-negra-5883-campana-7221-104887537-mp/p |
-| iPad 6 WiFi Reacondicionado 32GB Gris Espacial | Olímpica | $399.900 | $509.900 | $399.900 | $509.900 | −22% | 6 | https://www.olimpica.com/ipad-6-wifi-reacondicionado-32gb-gris-espacial-1002379346/p |
-| Bateria de Cocina IMUSA Maestro 7 Piezas Acero Inoxidable | Imusa | $371.939 | $459.900 | $371.939 | $459.900 | −19% | 6 | https://www.imusa.com.co/bateria-cocina-imusa-maestro-7-piezas-acero-inoxidable/p |
+| Parlante con Bluetooth Harman Kardon Go + Play 3 de 160 W RMS | Panamericana | $899.900 | $1.149.900 | $899.900 | — | −22% | 3 | https://www.panamericana.com.co/parlante-bluetooth-harman-kardon-160w-rms-go-play-3-669080/p |
 | Freidora de Aire OSTER 7.5 litros  Digital Negro 2204933 | Carulla | $364.900 | $439.900 | $364.900 | $439.900 | −17% | 6 | https://secure.carulla.com/freidora-75-digital-oster-75-litros-digital-negro-con-plateado-2204933-3187091/p |
 | Parlante portable con Bluetooth y karaoke Brodu BTS-2237 de 35 W RMS | Panamericana | $249.900 | $299.900 | $249.900 | $299.900 | −17% | 6 | https://www.panamericana.com.co/parlante-bluetooth-de-35w-rms-bts-2237-portable-con-karaoke-brodu-734735/p |
 | Celular Samsung Galaxy S23 5G 128Gb Ram 8G Negro Reacondicionado | Carulla | $1.149.900 | $1.369.900 | $1.149.900 | $1.369.900 | −16% | 6 | https://secure.carulla.com/celular-samsung-galaxy-s23-5g-128gb-ram-8g-negro-reacondicionado-104745531-mp/p |
