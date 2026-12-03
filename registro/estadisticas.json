@@ -1,55 +1,55 @@
 {
- "ejecuciones": 25,
- "alertas": 351,
+ "ejecuciones": 26,
+ "alertas": 358,
  "desde": "2026-11-24T03:55:29.210901+00:00",
- "ultima": "2026-12-02T15:51:52.140285+00:00",
+ "ultima": "2026-12-03T17:35:32.695060+00:00",
  "estado_tiendas": {
   "Olímpica": {
    "ok": 60,
    "errores": 14,
-   "ofertas": 2415,
+   "ofertas": 2417,
    "ultimo_error": "HTTP 400"
   },
   "Carulla": {
    "ok": 90,
    "errores": 0,
-   "ofertas": 4003,
+   "ofertas": 3976,
    "ultimo_error": ""
   },
   "Panamericana": {
    "ok": 56,
    "errores": 14,
-   "ofertas": 1346,
+   "ofertas": 1344,
    "ultimo_error": "HTTP 400"
   },
   "Haceb": {
    "ok": 49,
    "errores": 14,
-   "ofertas": 369,
+   "ofertas": 366,
    "ultimo_error": "HTTP 400"
   },
   "Challenger": {
    "ok": 47,
    "errores": 14,
-   "ofertas": 291,
+   "ofertas": 286,
    "ultimo_error": "HTTP 400"
   },
   "Whirlpool": {
    "ok": 49,
    "errores": 14,
-   "ofertas": 326,
+   "ofertas": 324,
    "ultimo_error": "HTTP 400"
   },
   "Imusa": {
    "ok": 46,
    "errores": 14,
-   "ofertas": 134,
+   "ofertas": 138,
    "ultimo_error": "HTTP 400"
   },
   "Electrolux": {
    "ok": 46,
    "errores": 14,
-   "ofertas": 116,
+   "ofertas": 112,
    "ultimo_error": "HTTP 400"
   },
   "Mercado Libre (tiendas oficiales)": {
@@ -59,6 +59,6 @@
    "ultimo_error": "faltan credenciales ML (ver README)"
   }
  },
- "ultimo_resumen": "2026-12-02",
- "ultima_publicacion": "2026-12-02 10"
+ "ultimo_resumen": "2026-12-03",
+ "ultima_publicacion": "2026-12-03 12"
 }
