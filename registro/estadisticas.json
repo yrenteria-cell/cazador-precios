@@ -1,25 +1,25 @@
 {
- "ejecuciones": 33,
+ "ejecuciones": 34,
  "alertas": 364,
  "desde": "2026-11-24T03:55:29.210901+00:00",
- "ultima": "2026-12-06T07:15:25.279610+00:00",
+ "ultima": "2026-12-06T16:28:22.687216+00:00",
  "estado_tiendas": {
   "Olímpica": {
-   "ok": 56,
-   "errores": 17,
-   "ofertas": 2233,
+   "ok": 58,
+   "errores": 16,
+   "ofertas": 2331,
    "ultimo_error": "HTTP 400"
   },
   "Carulla": {
    "ok": 90,
    "errores": 0,
-   "ofertas": 3922,
+   "ofertas": 4005,
    "ultimo_error": ""
   },
   "Panamericana": {
-   "ok": 56,
-   "errores": 14,
-   "ofertas": 1331,
+   "ok": 55,
+   "errores": 15,
+   "ofertas": 1293,
    "ultimo_error": "HTTP 400"
   },
   "Haceb": {
@@ -59,6 +59,6 @@
    "ultimo_error": "faltan credenciales ML (ver README)"
   }
  },
- "ultimo_resumen": "2026-12-05",
- "ultima_publicacion": "2026-12-06 02"
+ "ultimo_resumen": "2026-12-06",
+ "ultima_publicacion": "2026-12-06 11"
 }
