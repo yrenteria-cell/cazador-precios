@@ -1,6 +1,6 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-12-08 10:54 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-12-08 20:50 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
@@ -10,16 +10,15 @@ Actualizado: 2026-12-08 10:54 (hora Colombia). Productos cuyo precio de hoy est�
 | Televisor smart Caixun de 32" C32KAHGQ | Panamericana | $629.900 | $1.569.900 | $629.900 | $1.569.900 | −60% | 13 | https://www.panamericana.com.co/televisor-caixun-de-32-smart-tv-c32kahgq-734630/p |
 | Televisor smart Caixun QLED de 43" C43KAFGQ | Panamericana | $849.900 | $2.099.900 | $849.900 | $2.099.900 | −60% | 13 | https://www.panamericana.com.co/televisor-caixun-de-43-qled-smart-tv-c43kafgq-734632/p |
 | Televisor smart Caixun de 40" C40KAFGQ | Panamericana | $829.900 | $1.899.900 | $829.900 | $1.899.900 | −56% | 13 | https://www.panamericana.com.co/televisor-caixun-de-40-smart-tv-c40kafgq-734631/p |
+| Monitor Samsung S27fg530en Odyssey G5 27 Pulgadas Ips (2560 X 1440) 2K 200Hz 1Ms | Carulla | $889.900 | $1.989.900 | $889.900 | $1.989.900 | −55% | 13 | https://secure.carulla.com/monitor-samsung-s27fg530en-odyssey-g5-27-pulgadas-ips-2560-x-1440-2k-200hz-1ms-105082992-mp/p |
 | Videojuego Horizon Zero Dawn Remastered Ps5 Fisico | Carulla | $139.900 | $269.900 | $139.900 | $269.900 | −48% | 14 | https://secure.carulla.com/horizon-zero-dawn-remasterizado-ps5-sony-103937927-mp/p |
-| Monitor Lenovo L27-4C de 27", gris | Panamericana | $549.900 | $1.003.950 | $549.900 | $608.900 | −45% | 13 | https://www.panamericana.com.co/monitor-lenovo-l27-4c-de-27-gris-726273/p |
 | Fatal Fury City Of The Wolves Edición Especial Playstation 5 | Carulla | $249.900 | $339.900 | $249.900 | $339.900 | −26% | 14 | https://secure.carulla.com/fatal-fury-city-of-the-wolves-edicion-especial-playstation-5-104436950-mp/p |
 | Parlante JBL con Bluetooth Flip 7 de 35 W RMS, rosado | Panamericana | $469.900 | $629.900 | $469.900 | $469.900 | −25% | 14 | https://www.panamericana.com.co/parlante-jbl-con-bluetooth-flip-7-de-35-w-rms-rosado-731395/p |
 | Parlante Klip Xtreme BoomBlaster KLS-665 de 120 W RMS | Panamericana | $299.900 | $399.900 | $299.900 | $299.900 | −25% | 14 | https://www.panamericana.com.co/parlante-boomblaster-de-120w-rms-kls-665-716438/p |
 | Control inalámbrico Turtle Beach Victrix Pro BFG PS5, PS4 y PC. | Panamericana | $503.900 | $649.900 | $503.900 | $649.900 | −22% | 10 | https://www.panamericana.com.co/control-inalambrico-victrix-pro-bfg-726968/p |
 | Nevera Convencional Mabe 211 Litros Brutos Grafito RMU210NACG1 | Olímpica | $979.000 | $1.252.900 | $979.000 | $1.252.900 | −22% | 14 | https://www.olimpica.com/nevera-convencional-mabe-211-litros-brutos-grafito-rmu210nacg1-1002385355/p |
-| Celular Xiaomi Poco F8 Pro 5G Negro 512Gb 12Ram 50Mp | Carulla | $2.499.770 | $3.151.128 | $2.499.800 | $3.802.355 | −21% | 12 | https://secure.carulla.com/celular-xiaomi-poco-f8-pro-5g-negro-512gb-12ram-50mp-124162407-mp/p |
 | Parlante portátil con Bluetooth Soundcore Rave Neo 2 de 80 W RMS, negro | Panamericana | $399.900 | $499.900 | $399.900 | $399.900 | −20% | 14 | https://www.panamericana.com.co/parlante-portatil-bluetooth-rave-neo-2-80-w-rms-soundcore-negro-730565/p |
-| Consola Nintendo Switch 2 Juego Mario Kart World Bundle | Carulla | $2.585.900 | $3.199.900 | $2.585.900 | $3.199.900 | −19% | 11 | https://secure.carulla.com/consola-nintendo-switch-2-con-mario-kart-world-y-3-meses-membresia-online-105323491-mp/p |
+| Consola Nintendo Switch 2 Juego Mario Kart World Bundle | Carulla | $2.585.900 | $3.199.900 | $2.585.900 | $3.199.900 | −19% | 12 | https://secure.carulla.com/consola-nintendo-switch-2-con-mario-kart-world-y-3-meses-membresia-online-105323491-mp/p |
 | Timón Logitech G923 para Xbox, PC, AMR, negro | Panamericana | $1.269.900 | $1.559.900 | $1.269.900 | $1.699.900 | −19% | 14 | https://www.panamericana.com.co/timon-logitech-gaming-g923-xbox-pc-amr-negro-607772/p |
 | Televisor TCL 55 pulgadas QLED Uhd4K Smart TV 55P7K | Carulla | $1.449.900 | $1.749.900 | $1.449.900 | $1.749.900 | −17% | 14 | https://secure.carulla.com/televisor-tcl-55-pulgadas-qled-uhd-4k-smart-tv-55p7k-3215486/p |
 | Timón Logitech G920 para Xbox One y PC | Panamericana | $1.129.900 | $1.349.900 | $1.129.900 | $1.349.900 | −16% | 14 | https://www.panamericana.com.co/timon-para-xbox-one-y-pc-g920-logitech/p |
