@@ -1,20 +1,20 @@
 {
- "ejecuciones": 47,
+ "ejecuciones": 48,
  "alertas": 374,
  "desde": "2026-11-24T03:55:29.210901+00:00",
- "ultima": "2026-12-13T07:58:31.380939+00:00",
+ "ultima": "2026-12-13T23:45:25.596868+00:00",
  "estado_tiendas": {
   "Olímpica": {
-   "ok": 60,
-   "errores": 14,
-   "ofertas": 2400,
+   "ok": 59,
+   "errores": 15,
+   "ofertas": 2348,
    "ultimo_error": "HTTP 400"
   },
   "Carulla": {
-   "ok": 90,
-   "errores": 0,
-   "ofertas": 3938,
-   "ultimo_error": ""
+   "ok": 86,
+   "errores": 2,
+   "ofertas": 3869,
+   "ultimo_error": "HTTP 500"
   },
   "Panamericana": {
    "ok": 56,
@@ -49,7 +49,7 @@
   "Electrolux": {
    "ok": 47,
    "errores": 14,
-   "ofertas": 158,
+   "ofertas": 154,
    "ultimo_error": "HTTP 400"
   },
   "Mercado Libre (tiendas oficiales)": {
@@ -59,6 +59,6 @@
    "ultimo_error": "faltan credenciales ML (ver README)"
   }
  },
- "ultimo_resumen": "2026-12-12",
- "ultima_publicacion": "2026-12-13 02"
+ "ultimo_resumen": "2026-12-13",
+ "ultima_publicacion": "2026-12-13 18"
 }
