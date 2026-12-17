@@ -1,6 +1,6 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-12-17 15:30 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-12-17 18:50 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
@@ -11,6 +11,8 @@ Actualizado: 2026-12-17 15:30 (hora Colombia). Productos cuyo precio de hoy est�
 | Parlante JBL Flip Essential 3 SE | Olímpica | $329.900 | $449.900 | $329.900 | $449.900 | −27% | 21 | https://www.olimpica.com/parlante-jbl-flip-essential-3-se-1002418299/p |
 | Combo Xiaomi Redmi Note 17 256Gb 6Gb Ram Morado + Parlante | Carulla | $949.898 | $1.289.898 | $949.898 | $1.289.898 | −26% | 23 | https://secure.carulla.com/combo-xiaomi-redmi-note-17-256gb-6gb-ram-morado-parlante-105533964-mp/p |
 | Celular Xiaomi Poco F8 Pro 5G Plata Titanio 512Gb 12Ram 50Mp | Carulla | $2.889.840 | $3.859.990 | $2.199.900 | $3.859.990 | −25% | 23 | https://secure.carulla.com/celular-xiaomi-poco-f8-pro-5g-plata-titanio-512gb-12ram-50mp-124162396-mp/p |
+| Audífonos JBL Sense Lite Azul | Olímpica | $314.900 | $409.900 | $314.900 | $409.900 | −23% | 21 | https://www.olimpica.com/audifonos-jbl-sense-lite-azul-1002418289/p |
+| Aire Acondicionado CoolXpress Convencional MIDEA 12000 Btu 220 V MAS12C2EFS | Carulla | $1.029.900 | $1.282.900 | $1.282.900 | $1.282.900 | −20% | 16 | https://secure.carulla.com/aire-acondicionado-coolxpress-convencional-midea-12000-btu-220-v-mas12c2efs-3272930/p |
 | Audífonos JBL Sense Pro Morado | Olímpica | $499.900 | $619.900 | $499.900 | $619.900 | −19% | 21 | https://www.olimpica.com/audifonos-jbl-sense-pro-morado-1002418297/p |
 | Audífonos JBL Sense Pro Negro | Olímpica | $499.900 | $619.900 | $499.900 | $619.900 | −19% | 12 | https://www.olimpica.com/audifonos-jbl-sense-pro-negro-1002418273/p |
 | Parlante con Bluetooth JBL Charge 6 de 45 W RMS, rosado | Panamericana | $599.900 | $739.900 | $599.900 | $739.900 | −19% | 23 | https://www.panamericana.com.co/parlante-bluetooth-jbl-charge-6-45w-rms-rosado-727783/p |
@@ -21,7 +23,7 @@ Actualizado: 2026-12-17 15:30 (hora Colombia). Productos cuyo precio de hoy est�
 | Unidad de disco para consola PS5 edición digital modelo Slim | Panamericana | $349.900 | $419.900 | $349.900 | $349.900 | −17% | 23 | https://www.panamericana.com.co/unidad-de-disco-para-consola-digital-ps5-673115/p |
 | Televisor iFFALCON by TCL 65" (165cm) 4K Ultra UHD LED Google TV 65U65 | Olímpica | $1.881.900 | $2.249.000 | $1.881.900 | $2.249.000 | −16% | 15 | https://www.olimpica.com/televisor-iffalcon-by-tcl-65---165cm--4k-ultra-uhd-led-google-tv-65u65-1002408915/p |
 | Nevera No Frost Electrolux 245 Litros Brutos Inverter Negro ERT25A3C6DC | Olímpica | $1.467.900 | $1.751.900 | $1.467.900 | $1.751.900 | −16% | 9 | https://www.olimpica.com/nevera-no-frost-electrolux-245-litros-brutos-inverter-negro-ert25a3c6dc-1002418918/p |
-| Nevera Haceb No Frost 448 Litros Brutos con Dispensador de Agua | Olímpica | $2.082.900 | $2.481.900 | $2.082.900 | $2.481.900 | −16% | 22 | https://www.olimpica.com/nevera-haceb-no-frost-448-litros-brutos-con-dispensador-de-agua-1002382585/p |
+| Nevera Haceb No Frost 448 Litros Brutos con Dispensador de Agua | Olímpica | $2.082.900 | $2.481.900 | $2.082.900 | $2.481.900 | −16% | 23 | https://www.olimpica.com/nevera-haceb-no-frost-448-litros-brutos-con-dispensador-de-agua-1002382585/p |
 | Control PlayStation DualSense Edge Blanco | Olímpica | $1.048.900 | $1.245.000 | $1.048.900 | $1.245.000 | −16% | 23 | https://www.olimpica.com/control-playstation-dualsense-edge-blanco-1002416216/p |
 | Barra De Sonido Bose Lifestyle Ultra &Nbsp;0 Watts 5.1 Canales &Nbsp;Sonido Inme | Carulla | $4.299.900 | $5.099.900 | $4.299.900 | $4.299.900 | −16% | 23 | https://secure.carulla.com/barra-de-sonido-bose-lifestyle-ultra-0-watts-51-canales-sonido-inmersivo-negro-3263680/p |
 | Barra De Sonido BOSE LifeStyle Ultra &nbsp;0 Watts 5.1 Canales &nbsp;Sonido inme | Carulla | $4.299.900 | $5.099.900 | $4.299.900 | $4.299.900 | −16% | 23 | https://secure.carulla.com/barra-de-sonido-bose-lifestyle-ultra-0-watts-51-canales-sonido-inmersivo-blanco-3263679/p |
