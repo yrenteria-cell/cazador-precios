@@ -1,20 +1,20 @@
 {
- "ejecuciones": 55,
+ "ejecuciones": 56,
  "alertas": 377,
  "desde": "2026-11-24T03:55:29.210901+00:00",
- "ultima": "2026-12-17T09:39:18.502262+00:00",
+ "ultima": "2026-12-17T16:04:16.639051+00:00",
  "estado_tiendas": {
   "Olímpica": {
-   "ok": 60,
-   "errores": 14,
-   "ofertas": 2397,
+   "ok": 59,
+   "errores": 15,
+   "ofertas": 2350,
    "ultimo_error": "HTTP 400"
   },
   "Carulla": {
-   "ok": 90,
-   "errores": 0,
-   "ofertas": 3847,
-   "ultimo_error": ""
+   "ok": 86,
+   "errores": 2,
+   "ofertas": 3310,
+   "ultimo_error": "HTTP 503"
   },
   "Panamericana": {
    "ok": 56,
@@ -23,27 +23,27 @@
    "ultimo_error": "HTTP 400"
   },
   "Haceb": {
-   "ok": 48,
-   "errores": 14,
-   "ofertas": 355,
+   "ok": 46,
+   "errores": 15,
+   "ofertas": 262,
    "ultimo_error": "HTTP 400"
   },
   "Challenger": {
    "ok": 47,
    "errores": 14,
-   "ofertas": 281,
+   "ofertas": 276,
    "ultimo_error": "HTTP 400"
   },
   "Whirlpool": {
    "ok": 49,
    "errores": 14,
-   "ofertas": 356,
+   "ofertas": 358,
    "ultimo_error": "HTTP 400"
   },
   "Imusa": {
    "ok": 46,
    "errores": 14,
-   "ofertas": 132,
+   "ofertas": 130,
    "ultimo_error": "HTTP 400"
   },
   "Electrolux": {
@@ -59,6 +59,6 @@
    "ultimo_error": "faltan credenciales ML (ver README)"
   }
  },
- "ultimo_resumen": "2026-12-16",
- "ultima_publicacion": "2026-12-17 04"
+ "ultimo_resumen": "2026-12-17",
+ "ultima_publicacion": "2026-12-17 11"
 }
