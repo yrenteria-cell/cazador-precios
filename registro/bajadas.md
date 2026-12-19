@@ -1,6 +1,6 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-12-19 13:56 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-12-19 17:02 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Actualizado: 2026-12-19 13:56 (hora Colombia). Productos cuyo precio de hoy est�
 | Estufa de Piso Haceb Romero 50V Gas Natural 4 Puestos | Olímpica | $699.930 | $859.914 | $699.930 | $799.920 | −19% | 22 | https://www.olimpica.com/estufa-haceb-romero-50-vidrio---gas-natural---negra/p |
 | Lavadora Midea Carga Superior 10Kg (22libras) Gris MA200W101G-CO | Olímpica | $921.900 | $1.130.900 | $921.900 | $1.130.900 | −18% | 25 | https://www.olimpica.com/lavadora-midea-carga-superior-10kg--22libras--gris-ma200w101g-co-1002385347/p |
 | Lavadora Doble Tina Haceb Semiautomática 9Kg (19Lbs) Blanco LAV9KGSABL | Olímpica | $615.900 | $747.900 | $615.900 | $747.900 | −18% | 25 | https://www.olimpica.com/lavadora-doble-tina-haceb-semiautomatica-9kg--19lbs--blanco-lav9kgsabl-1002412110/p |
-| Iphone 18 Pro Max 5Gb 256Gb 12Gb Ram Borgoña | Carulla | $4.729.000 | $5.739.899 | $5.694.000 | $5.694.000 | −18% | 10 | https://secure.carulla.com/iphone-18-pro-max-5gb-256gb-12gb-ram-borgona-105210828-mp/p |
+| Iphone 18 Pro Max 5Gb 256Gb 12Gb Ram Borgoña | Carulla | $4.729.000 | $5.734.900 | $4.729.000 | $5.694.000 | −18% | 10 | https://secure.carulla.com/iphone-18-pro-max-5gb-256gb-12gb-ram-borgona-105210828-mp/p |
 | Lavadora Carga Superior Midea 20kg (44libras) Gris MA500W200/G-CO | Olímpica | $1.457.900 | $1.756.900 | $1.456.900 | $1.756.900 | −17% | 25 | https://www.olimpica.com/lavadora-carga-superior-midea-20kg--44libras--gris-ma500w200-g-co-1002382555/p |
 | Televisor iFFALCON by TCL 65" (165cm) 4K Ultra UHD LED Google TV 65U65 | Olímpica | $1.881.900 | $2.249.000 | $1.881.900 | $2.249.000 | −16% | 17 | https://www.olimpica.com/televisor-iffalcon-by-tcl-65---165cm--4k-ultra-uhd-led-google-tv-65u65-1002408915/p |
 | Control PlayStation DualSense Edge Blanco | Olímpica | $1.048.900 | $1.245.000 | $1.048.900 | $1.245.000 | −16% | 25 | https://www.olimpica.com/control-playstation-dualsense-edge-blanco-1002416216/p |
