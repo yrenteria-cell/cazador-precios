@@ -1,6 +1,6 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-12-19 03:42 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-12-19 09:46 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
@@ -11,15 +11,15 @@ Actualizado: 2026-12-19 03:42 (hora Colombia). Productos cuyo precio de hoy est�
 | Audífonos JBL Sense Pro Blanco | Olímpica | $429.900 | $619.900 | $429.900 | $619.900 | −31% | 22 | https://www.olimpica.com/audifonos-jbl-sense-pro-blanco-1002418290/p |
 | Audífonos JBL Sense Pro Azul | Olímpica | $429.900 | $619.900 | $429.900 | $619.900 | −31% | 22 | https://www.olimpica.com/audifonos-jbl-sense-pro-azul-1002418288/p |
 | Estufa de Mesa Haceb Avellana Gas Natural 4 Puestos Inoxidable | Olímpica | $254.030 | $362.900 | $254.030 | $290.320 | −30% | 25 | https://www.olimpica.com/estufa-de-mesa-haceb-avellana-t-gn-ne/p |
-| Estufa de Piso Haceb Romero Réflex Gas Natural 4 Puestos Negro 50-V GN NE | Olímpica | $760.130 | $1.085.900 | $760.130 | $868.720 | −30% | 25 | https://www.olimpica.com/estufa-haceb-romero-reflex-50-vidrio---gas-natural---negra/p |
 | Estufa de Mesa Haceb Avellana Gas Natural 4 Puestos GN PL | Olímpica | $254.030 | $362.900 | $254.030 | $290.320 | −30% | 25 | https://www.olimpica.com/estufa-haceb-de-mesa-avellana-gn-pl/p |
 | Estufa de Mesa Haceb Avellana V Gas Natural 4 Puestos Negro | Olímpica | $331.730 | $473.900 | $331.730 | $379.120 | −30% | 25 | https://www.olimpica.com/estufa-de-mesa-haceb-avellana-v-gn-ne/p |
 | Estufa de Piso Haceb Romero Gas Natural 4 Puestos Plata GAB-V | Olímpica | $574.630 | $820.900 | $574.630 | $820.900 | −30% | 25 | https://www.olimpica.com/estufa-a-gas-natural-haceb-romero-gab-v--plata/p |
 | Estufa de Piso Haceb Romero 50V Gas Propano 4 Puestos | Olímpica | $684.530 | $977.900 | $684.530 | $684.530 | −30% | 25 | https://www.olimpica.com/estufa-haceb-romero-50-vidrio---gas-propano---negra/p |
 | Tableta Lenovo Idea Tab Plus RAM 8 GB, 256 GB, 12.1", rosada | Panamericana | $1.152.000 | $1.599.900 | $1.152.000 | $1.599.900 | −28% | 25 | https://www.panamericana.com.co/tablet-idea-tab-plus-ram-8-gb-256-gb-12-1-720782/p |
 | Tableta Lenovo Idea Tab Plus de 12.1", RAM 8 GB, 256 GB, gris | Panamericana | $1.152.000 | $1.599.900 | $1.152.000 | $1.599.900 | −28% | 25 | https://www.panamericana.com.co/tableta-lenovo-idea-tab-plus-de-12-1-ram-8-gb-256-gb-gris-719743/p |
+| Celular Xiaomi Poco F8 Pro 5G Plata Titanio 512Gb 12Ram 50Mp | Carulla | $2.799.900 | $3.859.990 | $2.199.900 | $3.859.990 | −27% | 25 | https://secure.carulla.com/celular-xiaomi-poco-f8-pro-5g-plata-titanio-512gb-12ram-50mp-124162396-mp/p |
 | Parlante JBL Flip Essential 3 SE | Olímpica | $329.900 | $449.900 | $329.900 | $449.900 | −27% | 22 | https://www.olimpica.com/parlante-jbl-flip-essential-3-se-1002418299/p |
-| Combo Xiaomi Redmi Note 17 256Gb 6Gb Ram Morado + Parlante | Carulla | $949.898 | $1.289.898 | $949.898 | $949.990 | −26% | 25 | https://secure.carulla.com/combo-xiaomi-redmi-note-17-256gb-6gb-ram-morado-parlante-105533964-mp/p |
+| Combo Xiaomi Redmi Note 17 256Gb 6Gb Ram Morado + Parlante | Carulla | $949.898 | $1.289.898 | $949.898 | $949.898 | −26% | 25 | https://secure.carulla.com/combo-xiaomi-redmi-note-17-256gb-6gb-ram-morado-parlante-105533964-mp/p |
 | Estufa de Piso Haceb Romero Gas Natural 4 Puestos Negro 50-T GN NE | Olímpica | $585.130 | $785.746 | $585.130 | $668.720 | −26% | 25 | https://www.olimpica.com/estufa-haceb-romero-50-torre---gas-natural---negra/p |
 | Estufa de Piso Haceb Romero Gas Natural 4 Puestos Plata 50-T GN PL | Olímpica | $585.130 | $785.746 | $585.130 | $668.720 | −26% | 25 | https://www.olimpica.com/estufa-haceb-romero-50--torre---gas-natural---plata/p |
 | Estufa de Piso Haceb Romero Gas Propano 4 Puestos 50-T GP NE | Olímpica | $590.730 | $784.827 | $590.730 | $675.120 | −25% | 25 | https://www.olimpica.com/estufa-haceb-romero-50-torre---gas-propano---negra/p |
@@ -38,7 +38,6 @@ Actualizado: 2026-12-19 03:42 (hora Colombia). Productos cuyo precio de hoy est�
 | Lavadora Midea Carga Superior 10Kg (22libras) Gris MA200W101G-CO | Olímpica | $921.900 | $1.130.900 | $921.900 | $1.130.900 | −18% | 25 | https://www.olimpica.com/lavadora-midea-carga-superior-10kg--22libras--gris-ma200w101g-co-1002385347/p |
 | Lavadora Doble Tina Haceb Semiautomática 9Kg (19Lbs) Blanco LAV9KGSABL | Olímpica | $615.900 | $747.900 | $615.900 | $747.900 | −18% | 25 | https://www.olimpica.com/lavadora-doble-tina-haceb-semiautomatica-9kg--19lbs--blanco-lav9kgsabl-1002412110/p |
 | Nevera No Frost Electrolux 311 Litros Brutos Inverter Gris ERT30A3C6DS | Olímpica | $1.578.900 | $1.910.900 | $1.578.900 | $1.910.900 | −17% | 11 | https://www.olimpica.com/nevera-no-frost-electrolux-311-litros-brutos-inverter-gris-ert30a3c6ds-1002418916/p |
-| Portátil Asus Vivobook Go Amd Ryzen 3 Ram 8Gb Ddr5 Ssd 512Gb 15.6 | Carulla | $1.429.900 | $1.729.900 | $1.429.900 | $1.729.900 | −17% | 9 | https://secure.carulla.com/portatil-asus-vivobook-go-amd-ryzen-3-ram-8gb-ddr5-ssd-512gb-156-105217652-mp/p |
 | Lavadora Carga Superior Midea 20kg (44libras) Gris MA500W200/G-CO | Olímpica | $1.457.900 | $1.756.900 | $1.456.900 | $1.756.900 | −17% | 25 | https://www.olimpica.com/lavadora-carga-superior-midea-20kg--44libras--gris-ma500w200-g-co-1002382555/p |
 | Televisor iFFALCON by TCL 65" (165cm) 4K Ultra UHD LED Google TV 65U65 | Olímpica | $1.881.900 | $2.249.000 | $1.881.900 | $2.249.000 | −16% | 16 | https://www.olimpica.com/televisor-iffalcon-by-tcl-65---165cm--4k-ultra-uhd-led-google-tv-65u65-1002408915/p |
 | Nevera No Frost Electrolux 245 Litros Brutos Inverter Negro ERT25A3C6DC | Olímpica | $1.467.900 | $1.751.900 | $1.467.900 | $1.751.900 | −16% | 11 | https://www.olimpica.com/nevera-no-frost-electrolux-245-litros-brutos-inverter-negro-ert25a3c6dc-1002418918/p |
