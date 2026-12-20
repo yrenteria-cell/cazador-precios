@@ -1,6 +1,6 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-12-20 11:14 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-12-20 15:11 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
@@ -37,13 +37,13 @@ Actualizado: 2026-12-20 11:14 (hora Colombia). Productos cuyo precio de hoy est�
 | Aire Acondicionado CoolXpress Convencional MIDEA 12000 Btu 220 V MAS12C2EFS | Carulla | $1.029.900 | $1.282.900 | $1.029.900 | $1.299.900 | −20% | 19 | https://secure.carulla.com/aire-acondicionado-coolxpress-convencional-midea-12000-btu-220-v-mas12c2efs-3272930/p |
 | Audífonos JBL Sense Pro Morado | Olímpica | $499.900 | $619.900 | $499.900 | $619.900 | −19% | 24 | https://www.olimpica.com/audifonos-jbl-sense-pro-morado-1002418297/p |
 | Audífonos JBL Sense Pro Negro | Olímpica | $499.900 | $619.900 | $499.900 | $619.900 | −19% | 15 | https://www.olimpica.com/audifonos-jbl-sense-pro-negro-1002418273/p |
-| Estufa de Piso Haceb Romero 50V Gas Natural 4 Puestos | Olímpica | $699.930 | $859.914 | $699.930 | $799.920 | −19% | 23 | https://www.olimpica.com/estufa-haceb-romero-50-vidrio---gas-natural---negra/p |
 | Lavadora Midea Carga Superior 10Kg (22libras) Gris MA200W101G-CO | Olímpica | $921.900 | $1.130.900 | $921.900 | $1.130.900 | −18% | 26 | https://www.olimpica.com/lavadora-midea-carga-superior-10kg--22libras--gris-ma200w101g-co-1002385347/p |
 | Lavadora Doble Tina Haceb Semiautomática 9Kg (19Lbs) Blanco LAV9KGSABL | Olímpica | $615.900 | $747.900 | $615.900 | $747.900 | −18% | 26 | https://www.olimpica.com/lavadora-doble-tina-haceb-semiautomatica-9kg--19lbs--blanco-lav9kgsabl-1002412110/p |
-| Iphone 18 Pro Max 5Gb 256Gb 12Gb Ram Borgoña | Carulla | $4.729.000 | $5.734.900 | $4.729.000 | $5.694.000 | −18% | 11 | https://secure.carulla.com/iphone-18-pro-max-5gb-256gb-12gb-ram-borgona-105210828-mp/p |
+| Iphone 18 Pro Max 5Gb 256Gb 12Gb Ram Borgoña | Carulla | $4.729.000 | $5.729.900 | $4.729.000 | $5.694.000 | −17% | 11 | https://secure.carulla.com/iphone-18-pro-max-5gb-256gb-12gb-ram-borgona-105210828-mp/p |
 | Lavadora Carga Superior Midea 20kg (44libras) Gris MA500W200/G-CO | Olímpica | $1.457.900 | $1.756.900 | $1.456.900 | $1.756.900 | −17% | 26 | https://www.olimpica.com/lavadora-carga-superior-midea-20kg--44libras--gris-ma500w200-g-co-1002382555/p |
 | Televisor iFFALCON by TCL 65" (165cm) 4K Ultra UHD LED Google TV 65U65 | Olímpica | $1.881.900 | $2.249.000 | $1.881.900 | $2.249.000 | −16% | 18 | https://www.olimpica.com/televisor-iffalcon-by-tcl-65---165cm--4k-ultra-uhd-led-google-tv-65u65-1002408915/p |
 | Control PlayStation DualSense Edge Blanco | Olímpica | $1.048.900 | $1.245.000 | $1.048.900 | $1.245.000 | −16% | 26 | https://www.olimpica.com/control-playstation-dualsense-edge-blanco-1002416216/p |
 | Barra De Sonido Bose Lifestyle Ultra &Nbsp;0 Watts 5.1 Canales &Nbsp;Sonido Inme | Carulla | $4.299.900 | $5.099.900 | $4.299.900 | $4.299.900 | −16% | 26 | https://secure.carulla.com/barra-de-sonido-bose-lifestyle-ultra-0-watts-51-canales-sonido-inmersivo-negro-3263680/p |
 | Barra De Sonido BOSE LifeStyle Ultra &nbsp;0 Watts 5.1 Canales &nbsp;Sonido inme | Carulla | $4.299.900 | $5.099.900 | $4.299.900 | $4.299.900 | −16% | 26 | https://secure.carulla.com/barra-de-sonido-bose-lifestyle-ultra-0-watts-51-canales-sonido-inmersivo-blanco-3263679/p |
+| Estufa de Piso Haceb Romero 50V Gas Natural 4 Puestos | Olímpica | $699.930 | $829.917 | $699.930 | $799.920 | −16% | 23 | https://www.olimpica.com/estufa-haceb-romero-50-vidrio---gas-natural---negra/p |
 | Consola Lenovo Legion Go Ryzen Z2 Go 1 TB 16 GB | Olímpica | $2.199.450 | $2.599.350 | $2.159.460 | $2.599.350 | −15% | 26 | https://www.olimpica.com/consola-lenovo-legion-go-ryzen--z2_go-16gb-1tb/p |
