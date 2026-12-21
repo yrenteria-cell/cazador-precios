@@ -1,6 +1,6 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-12-20 18:41 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-12-20 21:45 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Actualizado: 2026-12-20 18:41 (hora Colombia). Productos cuyo precio de hoy est�
 | Celular Xiaomi Poco F8 Pro 5G Plata Titanio 512Gb 12Ram 50Mp | Carulla | $2.799.880 | $3.859.990 | $2.199.900 | $3.859.990 | −27% | 26 | https://secure.carulla.com/celular-xiaomi-poco-f8-pro-5g-plata-titanio-512gb-12ram-50mp-124162396-mp/p |
 | Parlante JBL Flip Essential 3 SE | Olímpica | $329.900 | $449.900 | $329.900 | $449.900 | −27% | 24 | https://www.olimpica.com/parlante-jbl-flip-essential-3-se-1002418299/p |
 | Combo Xiaomi Redmi Note 17 256Gb 6Gb Ram Morado + Parlante | Carulla | $949.898 | $1.289.898 | $949.898 | $949.898 | −26% | 26 | https://secure.carulla.com/combo-xiaomi-redmi-note-17-256gb-6gb-ram-morado-parlante-105533964-mp/p |
-| Celular Honor Play 20A 64 Gb 4 Gb Ram Azul | Carulla | $510.990 | $689.820 | $689.510 | $689.630 | −26% | 8 | https://secure.carulla.com/celular-honor-play-20a-64-gb-4-gb-ram-azul-105604082-mp/p |
+| Celular Honor Play 20A 64 Gb 4 Gb Ram Azul | Carulla | $510.990 | $689.810 | $510.990 | $689.630 | −26% | 8 | https://secure.carulla.com/celular-honor-play-20a-64-gb-4-gb-ram-azul-105604082-mp/p |
 | Estufa de Piso Haceb Romero Gas Natural 4 Puestos Negro 50-T GN NE | Olímpica | $585.130 | $785.746 | $585.130 | $668.720 | −26% | 26 | https://www.olimpica.com/estufa-haceb-romero-50-torre---gas-natural---negra/p |
 | Estufa de Piso Haceb Romero Gas Natural 4 Puestos Plata 50-T GN PL | Olímpica | $585.130 | $785.746 | $585.130 | $668.720 | −26% | 26 | https://www.olimpica.com/estufa-haceb-romero-50--torre---gas-natural---plata/p |
 | Estufa de Piso Haceb Romero Gas Propano 4 Puestos 50-T GP NE | Olímpica | $590.730 | $784.827 | $590.730 | $675.120 | −25% | 26 | https://www.olimpica.com/estufa-haceb-romero-50-torre---gas-propano---negra/p |
@@ -34,12 +34,12 @@ Actualizado: 2026-12-20 18:41 (hora Colombia). Productos cuyo precio de hoy est�
 | Estufa de Piso Haceb Cristal 60-T 4 Puestos Gas Natural Negro | Olímpica | $1.367.730 | $1.719.432 | $1.367.730 | $1.563.120 | −20% | 26 | https://www.olimpica.com/estufa-haceb-cristal-60-t-gn-negro/p |
 | Máquina de café Haceb con molino integrado Lino | Haceb | $999.900 | $1.249.900 | $999.900 | $999.900 | −20% | 26 | https://www.haceb.com/cafe-espressomolino-haceb-lino-9003569/p |
 | Aspiradora Inalámbrica T-Fal X-Pert 7.60 140 Watts 6 Accesorios | Olímpica | $639.920 | $799.900 | $559.930 | $799.900 | −20% | 26 | https://www.olimpica.com/aspiradora-inalambrica-t-fal-x-pert-7-60/p |
-| Aire Acondicionado CoolXpress Convencional MIDEA 12000 Btu 220 V MAS12C2EFS | Carulla | $1.029.900 | $1.282.900 | $1.029.900 | $1.299.900 | −20% | 19 | https://secure.carulla.com/aire-acondicionado-coolxpress-convencional-midea-12000-btu-220-v-mas12c2efs-3272930/p |
+| Aire Acondicionado CoolXpress Convencional MIDEA 12000 Btu 220 V MAS12C2EFS | Carulla | $1.029.900 | $1.282.900 | $1.029.900 | $1.299.900 | −20% | 20 | https://secure.carulla.com/aire-acondicionado-coolxpress-convencional-midea-12000-btu-220-v-mas12c2efs-3272930/p |
 | Audífonos JBL Sense Pro Morado | Olímpica | $499.900 | $619.900 | $499.900 | $619.900 | −19% | 24 | https://www.olimpica.com/audifonos-jbl-sense-pro-morado-1002418297/p |
-| Audífonos JBL Sense Pro Negro | Olímpica | $499.900 | $619.900 | $499.900 | $619.900 | −19% | 15 | https://www.olimpica.com/audifonos-jbl-sense-pro-negro-1002418273/p |
+| Audífonos JBL Sense Pro Negro | Olímpica | $499.900 | $619.900 | $499.900 | $619.900 | −19% | 16 | https://www.olimpica.com/audifonos-jbl-sense-pro-negro-1002418273/p |
 | Lavadora Midea Carga Superior 10Kg (22libras) Gris MA200W101G-CO | Olímpica | $921.900 | $1.130.900 | $921.900 | $921.900 | −18% | 26 | https://www.olimpica.com/lavadora-midea-carga-superior-10kg--22libras--gris-ma200w101g-co-1002385347/p |
 | Lavadora Doble Tina Haceb Semiautomática 9Kg (19Lbs) Blanco LAV9KGSABL | Olímpica | $615.900 | $747.900 | $615.900 | $615.900 | −18% | 26 | https://www.olimpica.com/lavadora-doble-tina-haceb-semiautomatica-9kg--19lbs--blanco-lav9kgsabl-1002412110/p |
-| Iphone 18 Pro Max 5Gb 256Gb 12Gb Ram Borgoña | Carulla | $4.729.000 | $5.729.900 | $4.729.000 | $5.694.000 | −17% | 11 | https://secure.carulla.com/iphone-18-pro-max-5gb-256gb-12gb-ram-borgona-105210828-mp/p |
+| Iphone 18 Pro Max 5Gb 256Gb 12Gb Ram Borgoña | Carulla | $4.729.000 | $5.729.900 | $4.729.000 | $5.694.000 | −17% | 12 | https://secure.carulla.com/iphone-18-pro-max-5gb-256gb-12gb-ram-borgona-105210828-mp/p |
 | Lavadora Carga Superior Midea 20kg (44libras) Gris MA500W200/G-CO | Olímpica | $1.457.900 | $1.756.900 | $1.456.900 | $1.457.900 | −17% | 26 | https://www.olimpica.com/lavadora-carga-superior-midea-20kg--44libras--gris-ma500w200-g-co-1002382555/p |
 | Televisor iFFALCON by TCL 65" (165cm) 4K Ultra UHD LED Google TV 65U65 | Olímpica | $1.881.900 | $2.249.000 | $1.881.900 | $2.249.000 | −16% | 18 | https://www.olimpica.com/televisor-iffalcon-by-tcl-65---165cm--4k-ultra-uhd-led-google-tv-65u65-1002408915/p |
 | Control PlayStation DualSense Edge Blanco | Olímpica | $1.048.900 | $1.245.000 | $1.048.900 | $1.245.000 | −16% | 26 | https://www.olimpica.com/control-playstation-dualsense-edge-blanco-1002416216/p |
