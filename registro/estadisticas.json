@@ -1,25 +1,25 @@
 {
- "ejecuciones": 91,
+ "ejecuciones": 92,
  "alertas": 384,
  "desde": "2026-11-24T03:55:29.210901+00:00",
- "ultima": "2026-12-25T06:31:33.112681+00:00",
+ "ultima": "2026-12-25T14:16:00.308941+00:00",
  "estado_tiendas": {
   "Olímpica": {
    "ok": 61,
    "errores": 14,
-   "ofertas": 2383,
+   "ofertas": 2384,
    "ultimo_error": "HTTP 400"
   },
   "Carulla": {
-   "ok": 90,
-   "errores": 0,
-   "ofertas": 3868,
-   "ultimo_error": ""
+   "ok": 89,
+   "errores": 1,
+   "ofertas": 3872,
+   "ultimo_error": "HTTP 500"
   },
   "Panamericana": {
    "ok": 57,
    "errores": 14,
-   "ofertas": 1217,
+   "ofertas": 1219,
    "ultimo_error": "HTTP 400"
   },
   "Haceb": {
@@ -37,7 +37,7 @@
   "Whirlpool": {
    "ok": 49,
    "errores": 14,
-   "ofertas": 341,
+   "ofertas": 347,
    "ultimo_error": "HTTP 400"
   },
   "Imusa": {
@@ -59,6 +59,6 @@
    "ultimo_error": "faltan credenciales ML (ver README)"
   }
  },
- "ultimo_resumen": "2026-12-24",
- "ultima_publicacion": "2026-12-25 01"
+ "ultimo_resumen": "2026-12-25",
+ "ultima_publicacion": "2026-12-25 09"
 }
