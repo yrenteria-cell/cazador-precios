@@ -1,6 +1,6 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-12-24 15:15 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-12-24 19:22 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
@@ -9,22 +9,22 @@ Actualizado: 2026-12-24 15:15 (hora Colombia). Productos cuyo precio de hoy est�
 | Celular ZTE A57 Pro de 6.75", RAM 4 GB, 128 GB, plateado | Panamericana | $299.900 | $469.900 | $299.900 | $499.900 | −36% | 18 | https://www.panamericana.com.co/celular-zte-a57-pro-de-6-75-ram-4-gb-128-gb-plateado-734516/p |
 | Audífonos JBL Sense Pro Blanco | Olímpica | $399.900 | $619.900 | $399.900 | $429.900 | −35% | 28 | https://www.olimpica.com/audifonos-jbl-sense-pro-blanco-1002418290/p |
 | Audífonos JBL Sense Pro Azul | Olímpica | $399.900 | $619.900 | $399.900 | $429.900 | −35% | 28 | https://www.olimpica.com/audifonos-jbl-sense-pro-azul-1002418288/p |
+| Celular Oppo A6s, RAM 6 GB, 256 GB, blanco | Panamericana | $1.149.900 | $1.699.900 | $1.149.900 | $1.699.900 | −32% | 29 | https://www.panamericana.com.co/celular-oppo-a6s-ram-6gb-256-gb-blanco-729473/p |
 | Nevera 710 litros Side by Side con Tecnología Xpert Energy Saver Gris- No Frost | Whirlpool | $4.077.573 | $5.999.900 | $4.077.573 | $5.999.900 | −32% | 29 | https://www.whirlpool.com.co/nevera-side-by-side-710-litros-xpert-energy-saver-wd5600s/p |
-| Celular Oppo A6s, RAM 6 GB, 256 GB, blanco | Panamericana | $1.149.900 | $1.654.900 | $1.149.900 | $1.699.900 | −31% | 29 | https://www.panamericana.com.co/celular-oppo-a6s-ram-6gb-256-gb-blanco-729473/p |
 | Celular Samsung Galaxy A57 5G 128Gb 8Gb Ram Lila | Carulla | $1.438.898 | $1.989.600 | $1.438.898 | $1.989.810 | −28% | 12 | https://secure.carulla.com/celular-samsung-galaxy-a57-5g-128gb-8gb-ram-lila-124191072-mp/p |
-| Celular Xiaomi Poco F8 Pro 5G Plata Titanio 512Gb 12Ram 50Mp | Carulla | $2.799.385 | $3.859.990 | $2.199.900 | $2.889.840 | −27% | 29 | https://secure.carulla.com/celular-xiaomi-poco-f8-pro-5g-plata-titanio-512gb-12ram-50mp-124162396-mp/p |
+| Celular Xiaomi Poco F8 Pro 5G Plata Titanio 512Gb 12Ram 50Mp | Carulla | $2.799.385 | $3.859.990 | $2.799.385 | $2.889.840 | −27% | 29 | https://secure.carulla.com/celular-xiaomi-poco-f8-pro-5g-plata-titanio-512gb-12ram-50mp-124162396-mp/p |
 | Combo Xiaomi Redmi Note 17 256Gb 6Gb Ram Morado + Parlante | Carulla | $949.895 | $1.289.898 | $949.895 | $949.898 | −26% | 29 | https://secure.carulla.com/combo-xiaomi-redmi-note-17-256gb-6gb-ram-morado-parlante-105533964-mp/p |
-| Celular Honor Play 20A 64 Gb 4 Gb Ram Azul | Carulla | $510.990 | $689.670 | $510.990 | $689.810 | −26% | 12 | https://secure.carulla.com/celular-honor-play-20a-64-gb-4-gb-ram-azul-105604082-mp/p |
+| Celular Honor Play 20A 64 Gb 4 Gb Ram Azul | Carulla | $510.990 | $689.630 | $510.990 | $689.810 | −26% | 12 | https://secure.carulla.com/celular-honor-play-20a-64-gb-4-gb-ram-azul-105604082-mp/p |
 | Portátil Gamer ASUS TUF F16 RTX 3050 Intel Core 5 210H RAM 8 GB 512 GB SSD FX607 | Carulla | $3.639.948 | $4.899.930 | $2.519.964 | $4.899.930 | −26% | 29 | https://secure.carulla.com/portatil-gaming-asus-tuf-gaming-f16-intel-core-i5-210h-ram-8-gb-512-gb-ssd-fx607vjr-tu286w-3257482/p |
 | Celular Nubia Air, RAM 8 GB, 256 GB, dorado | Panamericana | $679.900 | $899.900 | $679.900 | $899.900 | −24% | 29 | https://www.panamericana.com.co/celular-nubia-air-ram-8gb-256gb-6-78-dorado-720176/p |
 | Celular Nubia Air, RAM 8 GB, 256 GB, negro | Panamericana | $679.900 | $899.900 | $679.900 | $899.900 | −24% | 29 | https://www.panamericana.com.co/celular-nubia-air-ram-8gb-256gb-6-78-negro-720175/p |
 | Audífonos JBL Sense Pro Morado | Olímpica | $469.900 | $619.900 | $469.900 | $499.900 | −24% | 28 | https://www.olimpica.com/audifonos-jbl-sense-pro-morado-1002418297/p |
+| Celular Oppo A6c, RAM 4 GB, 128 GB, café | Panamericana | $699.900 | $899.900 | $699.900 | $899.900 | −22% | 29 | https://www.panamericana.com.co/celular-oppo-a6c-ram-4gb-128-gb-cafe-729480/p |
+| Celular Oppo A6c, RAM 4 GB, 128 GB, blanco | Panamericana | $699.900 | $899.900 | $699.900 | $899.900 | −22% | 29 | https://www.panamericana.com.co/celular-oppo-a6c-ram-4gb-128-gb-blanco-729481/p |
 | Celular Nubia Focus 2 Ultra, RAM 8 GB, 256 GB, blanco | Panamericana | $669.900 | $859.900 | $669.900 | $859.900 | −22% | 29 | https://www.panamericana.com.co/celular-nubia-focus-2-ultra-ram-8gb-256gb-6-8-blanco-716740/p |
 | Celular Nubia V80 Pro, RAM 8 GB, 256 GB, dorado | Panamericana | $559.900 | $699.900 | $559.900 | $699.900 | −20% | 12 | https://www.panamericana.com.co/celular-nubia-v80-pro-ram-8gb-256gb-6-75-dorado-720174/p |
 | Aire Acondicionado CoolXpress Convencional MIDEA 12000 Btu 220 V MAS12C2EFS | Carulla | $1.029.900 | $1.282.900 | $1.029.900 | $1.029.900 | −20% | 23 | https://secure.carulla.com/aire-acondicionado-coolxpress-convencional-midea-12000-btu-220-v-mas12c2efs-3272930/p |
-| Celular Oppo A6c, RAM 4 GB, 128 GB, café | Panamericana | $699.900 | $867.400 | $699.900 | $899.900 | −19% | 29 | https://www.panamericana.com.co/celular-oppo-a6c-ram-4gb-128-gb-cafe-729480/p |
-| Celular Oppo A6c, RAM 4 GB, 128 GB, blanco | Panamericana | $699.900 | $867.400 | $699.900 | $899.900 | −19% | 29 | https://www.panamericana.com.co/celular-oppo-a6c-ram-4gb-128-gb-blanco-729481/p |
-| Lavadora 27 kg carga superior Smart | Whirlpool | $3.203.786 | $3.969.900 | $3.203.786 | $3.969.900 | −19% | 29 | https://www.whirlpool.com.co/lavadora-inteligente-27kg-carga-superior-7mwtw7120lw/p |
+| Lavadora 27 kg carga superior Smart | Whirlpool | $3.203.786 | $3.969.900 | $3.203.786 | $3.969.900 | −19% | 28 | https://www.whirlpool.com.co/lavadora-inteligente-27kg-carga-superior-7mwtw7120lw/p |
 | Parlante JBL PartyBox Encore 2 Plus | Olímpica | $1.299.900 | $1.609.900 | $1.299.900 | $1.299.900 | −19% | 28 | https://www.olimpica.com/parlante-jbl-partybox-encore-2-plus-1002418301/p |
 | Lavadora Midea Carga Superior 10Kg (22libras) Gris MA200W101G-CO | Olímpica | $921.900 | $1.130.900 | $921.900 | $921.900 | −18% | 29 | https://www.olimpica.com/lavadora-midea-carga-superior-10kg--22libras--gris-ma200w101g-co-1002385347/p |
 | Celular ZTE Blade A35E, RAM 2 GB, 64 GB, verde | Panamericana | $245.900 | $299.900 | $245.900 | $299.900 | −18% | 29 | https://www.panamericana.com.co/celular-zte-blade-a35e-ram-2gb-64gb-6-52-verde-716755/p |
