@@ -1,6 +1,6 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-12-26 15:27 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-12-26 18:59 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Actualizado: 2026-12-26 15:27 (hora Colombia). Productos cuyo precio de hoy est�
 | Celular Oppo A6s, RAM 6 GB, 256 GB, blanco | Panamericana | $1.149.900 | $1.654.900 | $1.149.900 | $1.149.900 | −31% | 29 | https://www.panamericana.com.co/celular-oppo-a6s-ram-6gb-256-gb-blanco-729473/p |
 | Celular Samsung Galaxy A57 5G 128Gb 8Gb Ram Lila | Carulla | $1.437.898 | $1.989.510 | $1.437.898 | $1.989.710 | −28% | 14 | https://secure.carulla.com/celular-samsung-galaxy-a57-5g-128gb-8gb-ram-lila-124191072-mp/p |
 | Celular Xiaomi Poco F8 Pro 5G Plata Titanio 512Gb 12Ram 50Mp | Carulla | $2.799.365 | $3.859.990 | $2.799.365 | $2.799.900 | −27% | 29 | https://secure.carulla.com/celular-xiaomi-poco-f8-pro-5g-plata-titanio-512gb-12ram-50mp-124162396-mp/p |
-| Celular Honor Play 20A 64 Gb 4 Gb Ram Azul | Carulla | $510.990 | $689.570 | $510.990 | $689.710 | −26% | 14 | https://secure.carulla.com/celular-honor-play-20a-64-gb-4-gb-ram-azul-105604082-mp/p |
+| Celular Honor Play 20A 64 Gb 4 Gb Ram Azul | Carulla | $510.990 | $689.540 | $510.990 | $689.710 | −26% | 14 | https://secure.carulla.com/celular-honor-play-20a-64-gb-4-gb-ram-azul-105604082-mp/p |
 | Portátil Gamer ASUS TUF F16 RTX 3050 Intel Core 5 210H RAM 8 GB 512 GB SSD FX607 | Carulla | $3.639.948 | $4.899.930 | $2.519.964 | $4.899.930 | −26% | 29 | https://secure.carulla.com/portatil-gaming-asus-tuf-gaming-f16-intel-core-i5-210h-ram-8-gb-512-gb-ssd-fx607vjr-tu286w-3257482/p |
 | Celular Nubia Air, RAM 8 GB, 256 GB, dorado | Panamericana | $679.900 | $899.900 | $679.900 | $769.900 | −24% | 29 | https://www.panamericana.com.co/celular-nubia-air-ram-8gb-256gb-6-78-dorado-720176/p |
 | Celular Nubia Air, RAM 8 GB, 256 GB, negro | Panamericana | $679.900 | $899.900 | $679.900 | $769.900 | −24% | 29 | https://www.panamericana.com.co/celular-nubia-air-ram-8gb-256gb-6-78-negro-720175/p |
