@@ -1,21 +1,21 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-12-27 13:00 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-12-27 17:07 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
 | Celular ZTE A57 Pro de 6.75", RAM 4 GB, 128 GB, plateado | Panamericana | $299.900 | $469.900 | $299.900 | $499.900 | −36% | 21 | https://www.panamericana.com.co/celular-zte-a57-pro-de-6-75-ram-4-gb-128-gb-plateado-734516/p |
-| Celular ZTE A57 Pro de 6.75", RAM 4 GB, 128 GB, negro | Panamericana | $299.900 | $469.900 | $299.900 | $299.900 | −36% | 21 | https://www.panamericana.com.co/celular-zte-a57-pro-de-6-75-ram-4-gb-128-gb-negro-734514/p |
 | Audífonos JBL Sense Pro Blanco | Olímpica | $399.900 | $619.900 | $399.900 | $429.900 | −35% | 29 | https://www.olimpica.com/audifonos-jbl-sense-pro-blanco-1002418290/p |
 | Audífonos JBL Sense Pro Azul | Olímpica | $399.900 | $619.900 | $399.900 | $429.900 | −35% | 29 | https://www.olimpica.com/audifonos-jbl-sense-pro-azul-1002418288/p |
 | Celular Oppo A6s, RAM 6 GB, 256 GB, blanco | Panamericana | $1.149.900 | $1.654.900 | $1.149.900 | $1.149.900 | −31% | 29 | https://www.panamericana.com.co/celular-oppo-a6s-ram-6gb-256-gb-blanco-729473/p |
-| Celular Samsung Galaxy A57 5G 128Gb 8Gb Ram Lila | Carulla | $1.437.898 | $1.989.510 | $1.437.898 | $1.989.510 | −28% | 14 | https://secure.carulla.com/celular-samsung-galaxy-a57-5g-128gb-8gb-ram-lila-124191072-mp/p |
-| Celular Honor Play 20A 64 Gb 4 Gb Ram Azul | Carulla | $510.990 | $689.540 | $510.990 | $510.990 | −26% | 14 | https://secure.carulla.com/celular-honor-play-20a-64-gb-4-gb-ram-azul-105604082-mp/p |
+| Celular Samsung Galaxy A57 5G 128Gb 8Gb Ram Lila | Carulla | $1.437.898 | $1.989.510 | $1.437.898 | $1.989.510 | −28% | 15 | https://secure.carulla.com/celular-samsung-galaxy-a57-5g-128gb-8gb-ram-lila-124191072-mp/p |
+| Celular Honor Play 20A 64 Gb 4 Gb Ram Azul | Carulla | $510.990 | $689.510 | $510.990 | $510.990 | −26% | 15 | https://secure.carulla.com/celular-honor-play-20a-64-gb-4-gb-ram-azul-105604082-mp/p |
 | Portátil Gamer ASUS TUF F16 RTX 3050 Intel Core 5 210H RAM 8 GB 512 GB SSD FX607 | Carulla | $3.639.948 | $4.899.930 | $2.519.964 | $4.899.930 | −26% | 29 | https://secure.carulla.com/portatil-gaming-asus-tuf-gaming-f16-intel-core-i5-210h-ram-8-gb-512-gb-ssd-fx607vjr-tu286w-3257482/p |
 | Celular Nubia Air, RAM 8 GB, 256 GB, dorado | Panamericana | $679.900 | $899.900 | $679.900 | $769.900 | −24% | 29 | https://www.panamericana.com.co/celular-nubia-air-ram-8gb-256gb-6-78-dorado-720176/p |
 | Celular Nubia Air, RAM 8 GB, 256 GB, negro | Panamericana | $679.900 | $899.900 | $679.900 | $769.900 | −24% | 29 | https://www.panamericana.com.co/celular-nubia-air-ram-8gb-256gb-6-78-negro-720175/p |
 | Audífonos JBL Sense Pro Morado | Olímpica | $469.900 | $619.900 | $469.900 | $499.900 | −24% | 29 | https://www.olimpica.com/audifonos-jbl-sense-pro-morado-1002418297/p |
 | Celular Nubia Focus 2 Ultra, RAM 8 GB, 256 GB, blanco | Panamericana | $669.900 | $859.900 | $669.900 | $859.900 | −22% | 29 | https://www.panamericana.com.co/celular-nubia-focus-2-ultra-ram-8gb-256gb-6-8-blanco-716740/p |
+| Celular ZTE A57 Pro de 6.75", RAM 4 GB, 128 GB, negro | Panamericana | $299.900 | $384.900 | $299.900 | $299.900 | −22% | 21 | https://www.panamericana.com.co/celular-zte-a57-pro-de-6-75-ram-4-gb-128-gb-negro-734514/p |
 | Videojuego Grand Theft Auto Vi Gta 6 Playstation 5 Edición Estándar Versión Usa | Carulla | $359.900 | $459.900 | $359.900 | $459.900 | −22% | 18 | https://secure.carulla.com/videojuego-grand-theft-auto-vi-gta-6-playstation-5-edicion-estandar-version-usa-105564931-mp/p |
 | Aspiradora Inalámbrica T-Fal X-Pert 7.60 140 Watts 6 Accesorios | Olímpica | $639.920 | $799.900 | $559.930 | $639.920 | −20% | 29 | https://www.olimpica.com/aspiradora-inalambrica-t-fal-x-pert-7-60/p |
 | Aire Acondicionado CoolXpress Convencional MIDEA 12000 Btu 220 V MAS12C2EFS | Carulla | $1.029.900 | $1.282.900 | $1.029.900 | $1.029.900 | −20% | 26 | https://secure.carulla.com/aire-acondicionado-coolxpress-convencional-midea-12000-btu-220-v-mas12c2efs-3272930/p |
