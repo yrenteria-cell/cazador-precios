@@ -1,25 +1,25 @@
 {
- "ejecuciones": 99,
+ "ejecuciones": 100,
  "alertas": 384,
  "desde": "2026-11-24T03:55:29.210901+00:00",
- "ultima": "2026-12-26T23:59:00.988011+00:00",
+ "ultima": "2026-12-27T05:31:11.110894+00:00",
  "estado_tiendas": {
   "Olímpica": {
    "ok": 61,
    "errores": 14,
-   "ofertas": 2372,
+   "ofertas": 2370,
    "ultimo_error": "HTTP 400"
   },
   "Carulla": {
    "ok": 90,
    "errores": 0,
-   "ofertas": 3925,
+   "ofertas": 3900,
    "ultimo_error": ""
   },
   "Panamericana": {
    "ok": 57,
    "errores": 14,
-   "ofertas": 1216,
+   "ofertas": 1214,
    "ultimo_error": "HTTP 400"
   },
   "Haceb": {
@@ -37,7 +37,7 @@
   "Whirlpool": {
    "ok": 49,
    "errores": 14,
-   "ofertas": 343,
+   "ofertas": 341,
    "ultimo_error": "HTTP 400"
   },
   "Imusa": {
@@ -60,5 +60,5 @@
   }
  },
  "ultimo_resumen": "2026-12-26",
- "ultima_publicacion": "2026-12-26 18"
+ "ultima_publicacion": "2026-12-27 00"
 }
