@@ -1,17 +1,17 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-12-29 06:16 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-12-29 13:58 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
-| Audífonos JBL Sense Pro Blanco | Olímpica | $399.900 | $619.900 | $399.900 | $429.900 | −35% | 29 | https://www.olimpica.com/audifonos-jbl-sense-pro-blanco-1002418290/p |
-| Audífonos JBL Sense Pro Azul | Olímpica | $399.900 | $619.900 | $399.900 | $429.900 | −35% | 29 | https://www.olimpica.com/audifonos-jbl-sense-pro-azul-1002418288/p |
+| Audífonos JBL Sense Pro Blanco | Olímpica | $399.900 | $619.900 | $399.900 | $399.900 | −35% | 29 | https://www.olimpica.com/audifonos-jbl-sense-pro-blanco-1002418290/p |
+| Audífonos JBL Sense Pro Azul | Olímpica | $399.900 | $619.900 | $399.900 | $399.900 | −35% | 29 | https://www.olimpica.com/audifonos-jbl-sense-pro-azul-1002418288/p |
 | Celular Oppo A6s, RAM 6 GB, 256 GB, blanco | Panamericana | $1.149.900 | $1.654.900 | $1.149.900 | $1.149.900 | −31% | 29 | https://www.panamericana.com.co/celular-oppo-a6s-ram-6gb-256-gb-blanco-729473/p |
-| Aspiradora Trapeadora T-Fal X-Clean 7 Inalámbrica 2 en 1 | Imusa | $1.599.900 | $2.299.900 | $1.999.900 | $2.299.900 | −30% | 29 | https://www.imusa.com.co/aspiradora-2-en1-t-fal-x-clean-7-aspira-y-trapea-funcion-humedo-y-secado-con-aire-caliente/p |
-| Celular Samsung Galaxy A57 5G 128Gb 8Gb Ram Lila | Carulla | $1.437.898 | $1.989.510 | $1.437.898 | $1.989.360 | −28% | 16 | https://secure.carulla.com/celular-samsung-galaxy-a57-5g-128gb-8gb-ram-lila-124191072-mp/p |
+| Aspiradora Trapeadora T-Fal X-Clean 7 Inalámbrica 2 en 1 | Imusa | $1.599.900 | $2.299.900 | $1.599.900 | $2.299.900 | −30% | 29 | https://www.imusa.com.co/aspiradora-2-en1-t-fal-x-clean-7-aspira-y-trapea-funcion-humedo-y-secado-con-aire-caliente/p |
+| Celular Samsung Galaxy A57 5G 128Gb 8Gb Ram Lila | Carulla | $1.437.898 | $1.989.510 | $1.437.898 | $1.989.235 | −28% | 16 | https://secure.carulla.com/celular-samsung-galaxy-a57-5g-128gb-8gb-ram-lila-124191072-mp/p |
 | Celular Honor Play 20A 64 Gb 4 Gb Ram Azul | Carulla | $510.990 | $689.322 | $510.990 | $510.990 | −26% | 16 | https://secure.carulla.com/celular-honor-play-20a-64-gb-4-gb-ram-azul-105604082-mp/p |
-| Portátil Gamer ASUS TUF F16 RTX 3050 Intel Core 5 210H RAM 8 GB 512 GB SSD FX607 | Carulla | $3.639.948 | $4.899.930 | $2.519.964 | $4.899.930 | −26% | 29 | https://secure.carulla.com/portatil-gaming-asus-tuf-gaming-f16-intel-core-i5-210h-ram-8-gb-512-gb-ssd-fx607vjr-tu286w-3257482/p |
-| Audífonos JBL Sense Pro Morado | Olímpica | $469.900 | $619.900 | $469.900 | $499.900 | −24% | 29 | https://www.olimpica.com/audifonos-jbl-sense-pro-morado-1002418297/p |
+| Portátil Gamer ASUS TUF F16 RTX 3050 Intel Core 5 210H RAM 8 GB 512 GB SSD FX607 | Carulla | $3.639.948 | $4.899.930 | $2.519.964 | $3.639.948 | −26% | 29 | https://secure.carulla.com/portatil-gaming-asus-tuf-gaming-f16-intel-core-i5-210h-ram-8-gb-512-gb-ssd-fx607vjr-tu286w-3257482/p |
+| Audífonos JBL Sense Pro Morado | Olímpica | $469.900 | $619.900 | $469.900 | $469.900 | −24% | 29 | https://www.olimpica.com/audifonos-jbl-sense-pro-morado-1002418297/p |
 | Videojuego Grand Theft Auto Vi Gta 6 Playstation 5 Edición Estándar Versión Usa | Carulla | $359.900 | $459.900 | $359.900 | $459.900 | −22% | 20 | https://secure.carulla.com/videojuego-grand-theft-auto-vi-gta-6-playstation-5-edicion-estandar-version-usa-105564931-mp/p |
 | Combo Infinix Smart 20 128Gb 4Gb Ram Gris + Parlante | Carulla | $619.990 | $789.990 | $619.990 | — | −22% | 5 | https://secure.carulla.com/combo-infinix-smart-20-128gb-4gb-ram-gris-parlante-105533941-mp/p |
 | Aire Acondicionado CoolXpress Convencional MIDEA 12000 Btu 220 V MAS12C2EFS | Carulla | $1.029.900 | $1.282.900 | $1.029.900 | $1.029.900 | −20% | 28 | https://secure.carulla.com/aire-acondicionado-coolxpress-convencional-midea-12000-btu-220-v-mas12c2efs-3272930/p |
