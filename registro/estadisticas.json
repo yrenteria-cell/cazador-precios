@@ -1,25 +1,25 @@
 {
- "ejecuciones": 114,
+ "ejecuciones": 115,
  "alertas": 384,
  "desde": "2026-11-24T03:55:29.210901+00:00",
- "ultima": "2026-12-31T01:48:33.416137+00:00",
+ "ultima": "2026-12-31T08:41:01.078996+00:00",
  "estado_tiendas": {
   "Olímpica": {
    "ok": 60,
    "errores": 14,
-   "ofertas": 2359,
+   "ofertas": 2356,
    "ultimo_error": "HTTP 400"
   },
   "Carulla": {
    "ok": 90,
    "errores": 0,
-   "ofertas": 3822,
+   "ofertas": 3732,
    "ultimo_error": ""
   },
   "Panamericana": {
    "ok": 51,
    "errores": 14,
-   "ofertas": 1204,
+   "ofertas": 1201,
    "ultimo_error": "HTTP 400"
   },
   "Haceb": {
@@ -60,5 +60,5 @@
   }
  },
  "ultimo_resumen": "2026-12-30",
- "ultima_publicacion": "2026-12-30 20"
+ "ultima_publicacion": "2026-12-31 03"
 }
