@@ -1,6 +1,6 @@
 # Bajadas de precio frente a su propio historial
 
-Actualizado: 2026-12-31 17:22 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
+Actualizado: 2026-12-31 21:54 (hora Colombia). Productos cuyo precio de hoy está por debajo de su precio mediano de los últimos 30 días en la MISMA tienda (memoria del cazador). Una bajada aquí no es todavía una alerta: el cazador solo alerta lo que además se verifica.
 
 | Producto | Tienda | Precio hoy | Mediana 30 días | Mínimo 30 días | Hace 7 días | Bajada | Días de memoria | Enlace |
 |---|---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Actualizado: 2026-12-31 17:22 (hora Colombia). Productos cuyo precio de hoy est�
 | Celular Honor Play 20A 64 Gb 4 Gb Ram Azul | Carulla | $510.990 | $689.015 | $510.990 | $510.990 | −26% | 19 | https://secure.carulla.com/celular-honor-play-20a-64-gb-4-gb-ram-azul-105604082-mp/p |
 | Portátil Gamer ASUS TUF F16 RTX 3050 Intel Core 5 210H RAM 8 GB 512 GB SSD FX607 | Carulla | $3.639.948 | $4.899.930 | $2.519.964 | $3.639.948 | −26% | 29 | https://secure.carulla.com/portatil-gaming-asus-tuf-gaming-f16-intel-core-i5-210h-ram-8-gb-512-gb-ssd-fx607vjr-tu286w-3257482/p |
 | Audífonos inalámbricos JBL Soundgear Clips, negros | Panamericana | $299.900 | $399.900 | $299.900 | $499.900 | −25% | 29 | https://www.panamericana.com.co/audifonos-inalambricos-negros-clip-soundgear-724025/p |
-| Videojuego Grand Theft Auto Vi Gta 6 Playstation 5 Edición Estándar Versión Usa | Carulla | $359.900 | $459.900 | $359.900 | $359.900 | −22% | 22 | https://secure.carulla.com/videojuego-grand-theft-auto-vi-gta-6-playstation-5-edicion-estandar-version-usa-105564931-mp/p |
+| Videojuego Grand Theft Auto Vi Gta 6 Playstation 5 Edición Estándar Versión Usa | Carulla | $359.900 | $459.900 | $359.900 | $359.900 | −22% | 23 | https://secure.carulla.com/videojuego-grand-theft-auto-vi-gta-6-playstation-5-edicion-estandar-version-usa-105564931-mp/p |
 | Combo Infinix Smart 20 128Gb 4Gb Ram Gris + Parlante | Carulla | $619.990 | $789.990 | $619.990 | $789.990 | −22% | 8 | https://secure.carulla.com/combo-infinix-smart-20-128gb-4gb-ram-gris-parlante-105533941-mp/p |
 | Cabezal de aspiradora 2 en 1 Aerospin, Aspira y Trapea, Accesorio para X-Force 1 | Imusa | $279.920 | $349.900 | $279.920 | $349.900 | −20% | 29 | https://www.imusa.com.co/cabezal-de-aspiradora-2-en-1-aerospin-aspira-y-trapea-accesorio-para-x-force-1360/p |
 | Televisor Samsung 55 Pulgadas Neo Qled UHD 4K Qn55Qn70H | Olímpica | $2.239.950 | $2.777.538 | $2.239.950 | $2.822.337 | −19% | 28 | https://www.olimpica.com/televisor-samsung-55-pulgadas-138cm-neo-qled-4k-qn55qn70h/p |
